@@ -1,6 +1,6 @@
 # AetherOS
 
-**AetherOS** (Sessio Log) is a Progressive Web Application (PWA) to follow a Monday-to-Friday training routine, record the weight, repetitions, and RIR of each exercise, apply a double-progression criterion, and keep the last performance available for the next session.
+**AetherOS** (Session Log) is a Progressive Web Application (PWA) to follow a Monday-to-Friday training routine, record the weight, repetitions, and RIR of each exercise, apply a double-progression criterion, and keep the last performance available for the next session.
 
 The application is implemented in vanilla HTML, CSS, and JavaScript, with no framework or server-side component. Working data is stored locally in the browser of the device; there are no accounts and no synchronization.
 
